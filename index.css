@@ -1,0 +1,28 @@
+body{
+    display: flex;
+    background-color: rgb(108, 164, 28);
+    height: 100vh;
+}
+
+h1{
+    text-align: center;
+    color: rgb(47, 138, 53);
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    gap: 30px;
+}
+
+.form input{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
